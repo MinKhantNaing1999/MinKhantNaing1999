@@ -7,7 +7,7 @@
 ---
 
 ## 🔧 Tech Stack
-- **Languages:** Python, Java, JavaScript (Node.js) 
+- **Languages:** Python, Java, SQL, javascript
 - **Web:** Flask, FastApI, React, Express, MongoDB, Firebase  
 - **AI/ML:** PyTorch, TensorFlow, OpenCV, Scikit-learn  
 - **Tools:** Git, Docker, GCP, Jenkins
@@ -22,7 +22,7 @@
 ## 🌱 What I’m Learning
 - MLOps for computer vision
 - Associate AI Engineer course for Data Scientist   
-- Cloud deployment (AWS, Kubernetes)
+- IBM data scientist
 
 ## 📫 Connect with Me
 - 💼 [LinkedIn](www.linkedin.com/in/min-khant-naing-09a9b51ba)  
