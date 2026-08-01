@@ -85,6 +85,19 @@
 
 ---
 
+## 📱 Sender Name Registration Data Migration
+
+A data migration system for enterprise fraud-prevention platform, cleaning and restructuring to meet government regulatory requirements.
+
+**Tech Stack:** Python • pandas • PostgreSQL • regex
+
+- Built a multi-stage cleaning pipeline resolving structural corruption across the raw dataset
+- Implemented government-standard ID checksum validation and normalized entity identifiers to prevent duplicate-record errors.
+- Classified all registrant records into 5 legally-defined entity categories per regulatory specification, with automated contradiction detection.
+- Redesigned the data model into a normalized 3-table structure (master and transactional data) following a formal compliance review against a procurement specification.
+
+---
+
 ## 🚔 Data Integration Pipeline
 
 **Tech Stack:** MongoDB • PostgreSQL • Apache Airflow • Kestra • Python
@@ -170,19 +183,6 @@ https://huggingface.co/minkhantnaing/gun-detection-model
 - Microsoft Fabric
 - AWS Data Engineering
 - Advanced MLOps
-
----
-
-# 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MinKhantNaing1999&show_icons=true&theme=tokyonight" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MinKhantNaing1999&layout=compact&theme=tokyonight" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MinKhantNaing1999&theme=tokyonight"/>
-</p>
 
 ---
 
