@@ -192,7 +192,6 @@ https://huggingface.co/minkhantnaing/gun-detection-model
 https://www.linkedin.com/in/min-khant-naing-09a9b51ba
 
 🌐 **Portfolio**  
-https://portfolio-beige-phi-94.vercel.app/
 
 📧 **Email**  
 minkhantnaing344@gmail.com
