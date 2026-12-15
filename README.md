@@ -182,7 +182,7 @@ Myanmar (Native) · English (Fluent) · Thai (Intermediate) · German (A2)
 ---
 
 ## 📫 Connect with Me
-🌐 **Portfolio:** [YOUR-SITE.netlify.app](https://YOUR-SITE.netlify.app)  
+🌐 **Portfolio:** [min-khant-naing](https://minkhantnaing-portfolio.netlify.app/)  
 💼 **LinkedIn:** [min-khant-naing](https://www.linkedin.com/in/min-khant-naing-09a9b51ba)  
 📧 **Email:** minkhantnaing344@gmail.com
 
