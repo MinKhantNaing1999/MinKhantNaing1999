@@ -97,7 +97,7 @@
 
 ---
 
-### ⚡ Multi-Source Energy Data Ingestion — *Provincial electricity utility*
+### ⚡ Multi-Source Energy Data Ingestion — *Provincial electricity authority*
 **Tech Stack:** Apache Kafka • Apache Airflow • Python • PostgreSQL • SCADA / ICCP • GIS
 
 - Built ingestion pipelines combining meter readings, weather, GIS and SCADA data.
@@ -108,7 +108,7 @@
 
 ---
 
-### 🌳 Rubber Industry Data Platform — *National agricultural authority*
+### 🌳 Rubber Industry Data Platform — *Rubber authority*
 **Tech Stack:** Python • Apache Airflow • Kestra • REST API • PostgreSQL • Apache Superset
 
 - Built automated ETL pipelines ingesting auction and transaction data from APIs.
@@ -119,7 +119,7 @@
 
 ---
 
-### 🚔 Road Accident Data Integration & Embedded Dashboards — *National police agency*
+### 🚔 Road Accident Data Integration & Embedded Dashboards — *Traffic police system*
 **Tech Stack:** MongoDB • PostgreSQL • Apache Airflow • Kestra • Python • Apache Superset
 
 - Built ETL pipelines synchronising operational data from MongoDB into PostgreSQL.
@@ -130,21 +130,10 @@
 
 ---
 
-### 💧 Water-Quality KPI Data Warehouse — *Metropolitan water utility*
+### 💧 Water-Quality KPI Data Warehouse — *Metropolitan water Authority*
 **Tech Stack:** Star schema • KNIME • Power BI • SQL
 
-- Built a KPI data dictionary, star-schema model and ETL for a water-quality compliance KPI.
 - Fixed and redesigned Power BI dashboards across HR and budget reporting.
-
----
-
-### 📱 Sender Name Registration Data Migration — *Telecom regulator*
-**Tech Stack:** Python • pandas • PostgreSQL • regex
-
-- Built a multi-stage cleaning pipeline resolving structural corruption across the raw dataset.
-- Implemented government-standard ID checksum validation and normalised entity identifiers to prevent duplicates.
-- Classified registrant records into 5 legally defined entity categories with automated contradiction detection.
-- Redesigned the data model into a normalised 3-table structure (master and transactional data) after a formal compliance review.
 
 ---
 
